@@ -1,0 +1,3 @@
+FICTIONAL EDUCATIONAL DOCUMENT — not a real publication or scientific result.
+
+This synthetic example illustrates a graph-based multimodal clustering workflow. Each modality has a separate nearest-neighbor graph. A graph encoder aggregates neighbor features; a contrastive objective aligns paired sample representations. Clustering operates on the resulting features. This document provides no measured performance, no real authors and no real DOI.
